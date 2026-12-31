@@ -45,6 +45,8 @@ Meu principal projeto acadêmico, desenvolvido em equipe. Atuei como principal r
 **Stack:** JavaScript · Node.js · Express · MySQL · HTML · CSS  
 *Projeto apresentado e aprovado como MVP em 2026. Demonstração online indisponível no momento.*
 
+**[Ver código-fonte e documentação do EzEducation](https://github.com/simoesmarcos96/ezeducation-portfolio)**
+
 ### Outros projetos
 
 | Projeto | O que pratiquei |
